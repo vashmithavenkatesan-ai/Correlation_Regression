@@ -24,6 +24,18 @@ If y represents the dependent variable and x the independent variable, this rela
 ![image](https://github.com/ramjan1729/Correlation_Regression/assets/103921593/9eb48cbf-8ca3-4cd9-8440-ff45fd98333e)
 
 
-# Result
 
-# Output 
+
+# Output
+```
+23 24 26 28 23 30 35 39 26 36
+42 45 48 49 32 26 35 38 37 34
+The Correlation coefficient is -0.310
+The Regression line Y on X is ::: y = 38.600 + -0.394 (x-29.000)
+```
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/1a81272e-8617-49c2-bdfe-5e325a5c8117" />
+
+
+
+# Result
+The Correlation and regression for data analysis of objects from feeder using probability distribution are calculated.
